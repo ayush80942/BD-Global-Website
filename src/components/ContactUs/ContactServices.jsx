@@ -88,7 +88,7 @@ const OfficeHoursAndServices = () => {
             {/* WhatsApp Button */}
             <div className="mt-auto">
               <button 
-                onClick={() => window.open('https://wa.me/919876543210', '_blank')}
+                onClick={() => window.open('https://wa.me/918383883287', '_blank')}
                 className="w-full cursor-pointer bg-green-500 hover:bg-green-600 text-white font-medium py-3 px-4 rounded-lg transition-all duration-300 flex items-center justify-center gap-2"
               >
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">

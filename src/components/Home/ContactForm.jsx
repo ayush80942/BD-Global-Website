@@ -56,7 +56,7 @@ const ContactForm = () => {
   };
 
   const handleWhatsAppClick = () => {
-    window.open('https://wa.me/917678522441', '_blank');
+    window.open('https://wa.me/918383883287', '_blank');
   };
 
   return (
@@ -84,7 +84,7 @@ const ContactForm = () => {
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-custom-black mb-1">Phone</h3>
-                <p className="text-gray-600">+91 7678522441</p>
+                <p className="text-gray-600">+91 8383883287</p>
               </div>
             </div>
 
@@ -111,9 +111,9 @@ const ContactForm = () => {
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-custom-black mb-1">Office Address</h3>
-                <p className="text-gray-600">D 194, First Floor,</p>
-                <p className="text-gray-600">Okhla Phase 1,</p>
-                <p className="text-gray-600">New Delhi - 110019</p>
+                <p className="text-gray-600">C-58, II Floor, DDA Shed,</p>
+                <p className="text-gray-600">Okhla Phase I,</p>
+                <p className="text-gray-600">New Delhi - 110020</p>
               </div>
             </div>
 

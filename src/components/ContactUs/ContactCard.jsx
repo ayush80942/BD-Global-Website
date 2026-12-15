@@ -9,10 +9,10 @@ const ContactCard = () => {
         </svg>
       ),
       title: "Call Us",
-      line1: "+91 76785 22441",
+      line1: "+91 83838 83287",
       description: "Speak directly with our experts",
       buttonText: "Call Now",
-      buttonAction: () => window.open('tel:+917678522441', '_self')
+      buttonAction: () => window.open('tel:+918383883287', '_self')
     },
     {
       icon: (
@@ -25,7 +25,7 @@ const ContactCard = () => {
       line2: "24/7 Available",
       description: "Get immediate answers to your queries",
       buttonText: "Chat Now",
-      buttonAction: () => window.open('https://wa.me/917678522441', '_blank')
+      buttonAction: () => window.open('https://wa.me/918383883287', '_blank')
     },
     {
       icon: (

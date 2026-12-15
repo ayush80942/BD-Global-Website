@@ -4,16 +4,16 @@ const ContactOffice = () => {
   const officeDetails = {
     name: "BD Global Office",
     address: [
-      "D 194, First Floor,",
-      "Okhla Phase 1,",
-      "New Delhi - 110019"
+      "C-58, II Floor, DDA Shed,",
+      "Okhla Phase I,",
+      "New Delhi - 110020"
     ],
-    phone: "+91 7678522441",
+    phone: "+91 8383883287",
     email: "info@bd-global.in"
   };
 
   const handleGetDirections = () => {
-    const address = "D 194, First Floor, Okhla Phase 1, New Delhi - 110019, India";
+    const address = "C-58, II Floor, DDA Shed, Okhla Phase I, New Delhi - 110020, India";
     const encodedAddress = encodeURIComponent(address);
     window.open(`https://www.google.com/maps/search/?api=1&query=${encodedAddress}`, '_blank');
   };
@@ -28,7 +28,7 @@ const ContactOffice = () => {
             Visit Our Office
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Located in Okhla Phase 1, New Delhi
+            Located in Okhla Phase I, New Delhi
           </p>
         </div>
 
@@ -112,7 +112,7 @@ const ContactOffice = () => {
           <div className="bg-white rounded-lg p-8 shadow-lg">
             <div className="bg-gray-100 rounded-lg border-2 border-dashed border-gray-300 h-80 lg:h-96 flex flex-col items-center justify-center">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.5676!2d77.2736!3d28.5355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDMyJzA3LjgiTiA3N8KwMTYnMjUuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+                src="https://maps.google.com/maps?q=C-58%2C%20II%20Floor%2C%20DDA%20Shed%2C%20Okhla%20Phase%20I%2C%20New%20Delhi%20110020&output=embed"
                 width="100%" 
                 height="100%" 
                 style={{ border: 0, borderRadius: '8px' }}
